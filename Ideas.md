@@ -1,0 +1,3 @@
+Game play ideas:
+* Movement:
+  * What if the way you pointed your body (while you were grabbing something) was that pressing a button would point that side of your body in the direction you were facing. For example, if you press space then the top of your head would be pointing in the direction you were facing, if you pressed w while looking left, your body would rotate so that you would be look straight forward.
